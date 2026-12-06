@@ -1,6 +1,0 @@
-{
-  "name": "FolioVoice",
-  "description": "Natural-voice PDF audio reader with variable playback speed, uninterrupted background and screen-off listening, persistent resume memory, and interactive contents bookmarks.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
